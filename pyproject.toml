@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tier-planner"
+version = "0.1.0"
+description = "Plan Patreon / Substack membership tiers: prices, benefits, fees, churn, net income."
+requires-python = ">=3.9"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Asdale Dynamics, LLC"}]
+
+[project.scripts]
+tier-planner = "tier_planner.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["tier_planner*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
